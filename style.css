@@ -435,16 +435,6 @@ body{
 /* CERTIFICATIONS */
 .cert-grid{display:grid;grid-template-columns:repeat(2, 1fr);gap:26px;}
 .cert-card{padding:0;overflow:hidden;}
-.cert-preview{
-  height:150px;position:relative;display:flex;flex-direction:column;justify-content:center;
-  padding:20px 24px;color:#0B0F19;
-}
-.cert-unified{background:linear-gradient(135deg,#dfe6ee,#c7d2de);}
-.cert-thm{background:linear-gradient(135deg,#e8f7ee,#8fd4a8);}
-.cert-udemy{background:linear-gradient(135deg,#f5f5f5,#e2e2e2);}
-.cert-skillfied{background:linear-gradient(135deg,#fdf6e3,#f0dfa8);}
-.cert-brand{font-family:var(--mono);font-weight:700;font-size:0.85rem;letter-spacing:1px;opacity:0.6;}
-.cert-type{font-weight:700;font-size:1.15rem;margin-top:8px;}
 .cert-card h3{padding:20px 24px 0;font-size:1.1rem;}
 .cert-card .card-sub{padding:0 24px;}
 .cert-meta{padding:6px 24px 0;color:var(--text-dim);font-family:var(--mono);font-size:0.82rem;}
