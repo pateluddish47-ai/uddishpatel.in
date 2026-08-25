@@ -1,6 +1,5 @@
-// Shared micro-interactions used across every page: scroll-reveal entrance
-// animations (a distinct 3D-ish style per section — flip, tilt, spin, skew,
-// pop, swing) and animated stat counters.
+// Shared micro-interactions used across every page: a single quiet
+// fade-and-rise scroll-reveal, and animated stat counters.
 // All guarded so pages without a given element simply skip that feature.
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -10,28 +9,13 @@ document.addEventListener("DOMContentLoaded", () => {
   );
   fadeUpTargets.forEach(el => el.classList.add("reveal"));
 
-  // One signature entrance animation per page/section.
-  const PAGE_CARD_ANIMATIONS = {
-    about: "flip-in-y",
-    projects: "flip-in-x",
-    skills: "spin-in",
-    experience: "skew-in",
-    certifications: "pop-in",
-    contact: "swing-in",
-    resume: "fade-rotate-in",
-  };
-  const page = document.body.dataset.page;
-  const cardAnimation = PAGE_CARD_ANIMATIONS[page] || "reveal";
-
   document.querySelectorAll(".card").forEach((el, i) => {
-    el.classList.add(cardAnimation);
+    el.classList.add("reveal");
     const delay = Math.min(i % 6, 5);
     if (delay > 0) el.classList.add(`reveal-delay-${delay}`);
   });
 
-  const revealTargets = document.querySelectorAll(
-    ".reveal, .reveal-left, .reveal-right, .flip-in-y, .flip-in-x, .spin-in, .skew-in, .pop-in, .swing-in, .fade-rotate-in"
-  );
+  const revealTargets = document.querySelectorAll(".reveal");
   const revealObserver = new IntersectionObserver(
     entries => {
       entries.forEach(entry => {
