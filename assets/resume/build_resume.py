@@ -96,7 +96,7 @@ def project_title(name, stack):
 h1("Uddish Viralkumar Patel")
 subtitle("SOFTWARE DEVELOPER & CYBERSECURITY ENTHUSIAST")
 contact_line(
-    ["+91 83209 05694", "pateluddish47@gmail.com", "uddishpatel.in", "github.com/pateluddish47-ai"],
+    ["+91 83209 05694", "pateluddish26@gmail.com", "uddishpatel.in", "github.com/pateluddish47-ai"],
     links={2, 3},
 )
 contact_line(["linkedin.com/in/uddish-patel-1b9895393"], links={0})

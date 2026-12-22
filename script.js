@@ -152,7 +152,7 @@ if (contactForm) {
     const message = fields.message.el.value.trim();
 
     const body = `${message}\n\n— ${name} (${email})`;
-    const mailto = `mailto:pateluddish47@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const mailto = `mailto:pateluddish26@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
     status.classList.add("show");
     window.location.href = mailto;

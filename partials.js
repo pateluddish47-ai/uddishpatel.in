@@ -52,7 +52,7 @@ function renderFooter() {
       <div class="footer-links">
         <a href="https://linkedin.com/in/uddish-patel-1b9895393" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/pateluddish47-ai" target="_blank" rel="noopener">GitHub</a>
-        <a href="mailto:pateluddish47@gmail.com">Email</a>
+        <a href="mailto:pateluddish26@gmail.com">Email</a>
       </div>
     </footer>
   `;
