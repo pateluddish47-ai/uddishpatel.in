@@ -191,13 +191,13 @@ body[data-page="contact"] .section{background:linear-gradient(140deg,#d6e4ff,#e9
 @media(max-width:560px){.about-cards,.project-list,.skills-grid,.cert-grid,.edu-grid,.contact-layout{grid-template-columns:1fr}.contact-intro{grid-row:auto}.contact-portrait{height:270px}}
 
 /* Continuous single-page portfolio layout */
-html{scroll-behavior:smooth;scroll-padding-top:88px}
-.section:not(.hero){min-height:auto;padding-top:56px;padding-bottom:64px;scroll-margin-top:72px}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav-height)}
+.section:not(.hero){min-height:auto;padding-top:22px;padding-bottom:40px;scroll-margin-top:0}
 .section:not(.hero) .section-inner{max-width:1160px}
 .hero-portrait.cyber-visual{height:min(66vh,600px);min-height:380px;border-radius:34px;background:#e5e5f7;box-shadow:0 24px 54px #33324a20}
 .hero-portrait.cyber-visual img{width:100%;height:100%;object-fit:cover;object-position:center}
 .contact-page{border-radius:34px 34px 0 0}
-@media(max-width:760px){.section:not(.hero){padding-top:42px;padding-bottom:52px}.hero-portrait.cyber-visual{height:420px;min-height:0}}
+@media(max-width:760px){.section:not(.hero){padding-top:20px;padding-bottom:34px}.hero-portrait.cyber-visual{height:420px;min-height:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* Color accents for skills, learning, education and closing contact */
