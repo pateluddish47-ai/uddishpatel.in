@@ -8,7 +8,6 @@ const NAV_ITEMS = [
   { page: "projects", label: "Projects", href: "projects.html" },
   { page: "skills", label: "Skills", href: "skills.html" },
   { page: "certifications", label: "Certifications", href: "certifications.html" },
-  { page: "resume", label: "Resume", href: "resume.html" },
   { page: "contact", label: "Contact", href: "contact.html" },
 ];
 
@@ -25,9 +24,9 @@ function renderNav() {
   root.innerHTML = `
     <header class="navbar">
       <div class="nav-inner">
-        <a href="index.html" class="logo">Uddish Patel</a>
-        <nav class="nav-links">${links}</nav>
-        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <a href="index.html" class="logo"><span class="logo-mark">U</span><span>Uddish Patel</span></a>
+        <nav class="nav-links" id="mainNav" aria-label="Main navigation">${links}</nav>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -37,7 +36,14 @@ function renderNav() {
   const navToggle = document.getElementById("navToggle");
   const navLinks = document.querySelector(".nav-links");
   if (navToggle) {
-    navToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
+    navToggle.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", String(open));
+    });
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+    }));
   }
 }
 
@@ -47,7 +53,7 @@ function renderFooter() {
   const year = new Date().getFullYear();
   root.innerHTML = `
     <footer class="footer">
-      <div class="logo">Uddish Patel</div>
+      <div class="logo"><span class="logo-mark">U</span><span>Uddish Patel</span></div>
       <div>© ${year} Uddish Patel — All rights reserved.</div>
       <div class="footer-links">
         <a href="https://linkedin.com/in/uddish-patel-1b9895393" target="_blank" rel="noopener">LinkedIn</a>

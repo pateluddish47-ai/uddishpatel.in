@@ -2,10 +2,10 @@
 // Nav/footer injection lives in partials.js, ambient background in background.js.
 
 const phrases = [
-  "Computer Science Engineering Student",
-  "Cybersecurity Enthusiast",
-  "Python Developer",
-  "Web Developer"
+  "Cybersecurity-focused CSE student",
+  "Application security learner",
+  "Security tool builder",
+  "Python developer"
 ];
 
 const typewriterEl = document.getElementById("typewriter");

@@ -6,7 +6,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   // ---- scroll reveal --------------------------------------------------
   const fadeUpTargets = document.querySelectorAll(
-    ".section-title, .hero-inner, .resume-preview"
+    ".section-title, .hero-inner"
   );
   fadeUpTargets.forEach(el => el.classList.add("reveal"));
 
@@ -18,7 +18,6 @@ document.addEventListener("DOMContentLoaded", () => {
     experience: "skew-in",
     certifications: "pop-in",
     contact: "swing-in",
-    resume: "fade-rotate-in",
   };
   const page = document.body.dataset.page;
   const cardAnimation = PAGE_CARD_ANIMATIONS[page] || "reveal";
@@ -30,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   const revealTargets = document.querySelectorAll(
-    ".reveal, .reveal-left, .reveal-right, .flip-in-y, .flip-in-x, .spin-in, .skew-in, .pop-in, .swing-in, .fade-rotate-in"
+    ".reveal, .reveal-left, .reveal-right, .flip-in-y, .flip-in-x, .spin-in, .skew-in, .pop-in, .swing-in"
   );
   const revealObserver = new IntersectionObserver(
     entries => {
