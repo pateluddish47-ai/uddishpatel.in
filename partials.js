@@ -2,13 +2,13 @@
 // across seven separate HTML files. Active nav link is driven by data-page on <body>.
 
 const NAV_ITEMS = [
-  { page: "home", label: "Home", href: "index.html" },
-  { page: "about", label: "About", href: "about.html" },
-  { page: "experience", label: "Experience", href: "experience.html" },
-  { page: "projects", label: "Projects", href: "projects.html" },
-  { page: "skills", label: "Skills", href: "skills.html" },
-  { page: "certifications", label: "Certifications", href: "certifications.html" },
-  { page: "contact", label: "Contact", href: "contact.html" },
+  { page: "home", label: "Home", href: "#home" },
+  { page: "about", label: "About", href: "#about" },
+  { page: "experience", label: "Experience", href: "#experience" },
+  { page: "projects", label: "Projects", href: "#projects" },
+  { page: "skills", label: "Skills", href: "#skills" },
+  { page: "certifications", label: "Certifications", href: "#certifications" },
+  { page: "contact", label: "Contact", href: "#contact" },
 ];
 
 function renderNav() {

@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cybersecurity Projects | Uddish Patel</title>
-<meta name="description" content="Cybersecurity projects by Uddish Patel, including web vulnerability scanning, a Flask WAF and IDS, and password security analysis.">
+<title>Projects | Uddish Patel — Software &amp; Cybersecurity</title>
+<meta name="description" content="Software development and cybersecurity projects by Uddish Patel.">
 <link rel="canonical" href="https://uddishpatel.in/projects.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body data-page="projects">
@@ -18,8 +18,9 @@
 
 <main class="section" id="projects">
   <div class="section-inner">
-    <h2 class="section-title">Projects</h2>
-    <p class="section-lead">My focus is application security: finding weaknesses, understanding how they can be exploited, and building practical defenses. These projects put that learning into practice.</p>
+    <p class="page-eyebrow">SELECTED WORK</p>
+    <h1 class="section-title">Projects I’ve worked on.</h1>
+    <p class="section-lead">These projects span web applications and cybersecurity, from client records and appointment workflows to tools for checking common web security issues. They’re a mix of personal, study, and practical development work.</p>
     <div class="project-list">
 
       <div class="card project-card featured">
@@ -28,11 +29,10 @@
             <div>
               <span class="badge-pill">Featured</span>
               <h3>AegisScan</h3>
-              <div class="card-sub">Web Vulnerability Scanner</div>
+              <div class="card-sub">A Python and Flask learning project</div>
             </div>
           </div>
-          <p>AegisScan is a web-based vulnerability scanner built using Python and Flask designed to analyze web applications for security issues. It implements a comprehensive reconnaissance engine that performs DNS lookup, WHOIS queries, subdomain enumeration, and directory discovery.</p>
-          <p>The tool integrates port scanning capabilities and API endpoint analysis, along with checking security headers for misconfigurations. Core vulnerability detection includes Cross-Site Scripting (XSS) and SQL Injection scanning with an interactive dashboard that visualizes scan results for security professionals.</p>
+          <p>AegisScan brings several basic web assessment checks into one Flask interface. It covers reconnaissance, security headers, and simple XSS and SQL injection checks, with results shown in a dashboard.</p>
           <div class="key-features">
             <span class="kf-label">KEY FEATURES</span>
             <div class="kf-grid">
@@ -57,11 +57,10 @@
             <div>
               <span class="badge-pill">Featured</span>
               <h3>SentinelShield</h3>
-              <div class="card-sub">Advanced Intrusion Detection &amp; Web Protection System</div>
+              <div class="card-sub">Flask request inspection demo</div>
             </div>
           </div>
-          <p>SentinelShield is a lightweight Web Application Firewall (WAF) and Intrusion Detection System built in Flask that inspects HTTP requests in real time. It detects SQL injection, XSS, directory traversal, and command injection attacks via signature-based rule matching.</p>
-          <p>The system enforces per-IP rate limiting with temporary and permanent ban escalation based on threat level. A live threat dashboard visualizes incoming threats and blocked requests. Also includes a one-click "Attack Console" for demonstrating detections and an automated accuracy test harness with precision/recall/false-positive analysis.</p>
+          <p>SentinelShield is a small Flask project that checks incoming requests against rules for common patterns such as SQL injection, XSS, and directory traversal. It includes rate limiting and a dashboard for trying the rules.</p>
           <div class="key-features">
             <span class="kf-label">KEY FEATURES</span>
             <div class="kf-grid">
@@ -86,11 +85,11 @@
           <div class="card-head">
             <div>
               <h3>CA Management System</h3>
-              <div class="card-sub">Full-Stack Client Management Application</div>
+              <div class="card-sub">Client records and workflow app</div>
             </div>
           </div>
-          <p>A full-stack web application built for managing client data and workflows at a CA (Chartered Accountant) firm, using Python, Flask, and PostgreSQL. Designed and implemented REST APIs for handling client records and data operations with full CRUD functionality.</p>
-          <p>Features secure authentication, role-based access controls, and data validation. The database was initially built in SQLite and migrated to PostgreSQL for production readiness. The application was containerized with Docker and deployed to cloud platforms for scalability and performance.</p>
+          <p>A Python and Flask application for managing client records and common workflows at a chartered accountant firm. It uses a PostgreSQL database and REST endpoints for record operations.</p>
+          <p>The project also gave me practice with authentication, validation, Docker, and moving a small app from SQLite to PostgreSQL.</p>
           <div class="key-features">
             <span class="kf-label">KEY FEATURES</span>
             <div class="kf-grid">
@@ -114,10 +113,10 @@
           <div class="card-head">
             <div>
               <h3>Password Cracking &amp; Credential Attack Suite</h3>
-              <div class="card-sub">Ethical Password Security Toolkit</div>
+              <div class="card-sub">Password analysis and hash demo</div>
             </div>
           </div>
-          <p>An ethical password security toolkit with a live interactive Streamlit dashboard. It performs real crypt-hash cracking against Linux shadow files ($1/$5/$6$) and Windows NTLM hashes.</p>
+          <p>A Streamlit project for exploring password strength and hash security. It includes demonstrations for selected Linux and Windows hash formats; use it only with hashes you own or are authorized to assess.</p>
           <p>Includes a NIST SP 800-63B compliance engine with breach corpus validation, entropy analysis, and pattern checks. Features a live hardware benchmark measuring actual hashes/second at runtime. Visual analytics include entropy histograms, severity pie charts, and risk rankings. Comes with 38 automated pytest tests for reliability assurance.</p>
           <div class="key-features">
             <span class="kf-label">KEY FEATURES</span>
