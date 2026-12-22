@@ -242,3 +242,42 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
 #certifications .edu-card:nth-child(3){border-top:3px solid #a9a0bd}
 #contact{background:linear-gradient(135deg,#f3f1ed 0%,#f8f3f1 56%,#f5f0f4 100%)}
 #contact .contact-intro,#contact .contact-fit article,#contact .contact-details div{background:#fffdf9;box-shadow:0 8px 22px #5143360b;border:1px solid #eee6dc}
+
+/* Terminal and field-notes hero artwork, inspired by the supplied reference */
+.hero-portrait.cyber-visual{position:relative;isolation:isolate;overflow:hidden;height:min(72vh,650px);min-height:540px;border-radius:0;background-color:#f0f1e7;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420' viewBox='0 0 420 420'%3E%3Cg fill='none' stroke='%23aab89c' stroke-opacity='.24' stroke-width='1.3'%3E%3Cpath d='M-30 120C80 180 110 0 250 20S330 170 460 70M-40 190C100 270 130 60 270 80S350 220 460 130M-40 270C90 330 170 130 300 150S380 300 460 210M-40 350C110 410 200 220 330 240S400 370 460 290'/%3E%3Ccircle cx='210' cy='210' r='150' stroke-dasharray='4 5'/%3E%3C/g%3E%3C/svg%3E");box-shadow:none;color:#f0f1e7}
+.hero-portrait.cyber-visual::before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 78% 48%,transparent 0 35%,#f0f1e733 75%)}
+.cyber-workbench{position:absolute;z-index:2;left:0;top:48%;width:51%;min-height:78px;padding:12px 24px 11px 118px;border:1px solid #34463a;border-radius:20px 20px 0 0;background:#202a24;color:#d4dbca;font:600 15px/1.25 'DM Sans',sans-serif;box-shadow:0 12px 24px #17201920}
+.cyber-workbench>span{position:absolute;top:29px;left:28px;width:14px;height:14px;border-radius:50%;background:#d99f6a}.cyber-workbench>span:nth-child(2){left:52px;background:#d2d67e}.cyber-workbench>span:nth-child(3){left:76px;background:#90b27f}
+.cyber-workbench strong,.cyber-workbench small{display:block}.cyber-workbench strong{font-size:15px}.cyber-workbench small{color:#99a397}.cyber-workbench b{position:absolute;right:26px;top:29px;color:#9ba997}
+.cyber-terminal{position:absolute;z-index:1;right:10%;top:4%;bottom:5%;width:64%;padding:clamp(24px,4vw,54px) clamp(22px,4vw,58px);border:1px solid #34463a;border-radius:2px 2px 22px 22px;background:#19231d;color:#edf0e8;box-shadow:0 20px 45px #17201920}
+.terminal-eyebrow,.terminal-footer{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#96a394;letter-spacing:.12em}.terminal-eyebrow{margin:0 0 28px;font-size:clamp(.68rem,1vw,.9rem);font-weight:700;white-space:nowrap}
+.terminal-command{display:flex;gap:18px;margin:0 0 17px;color:#d9e0d4;font:600 clamp(.82rem,1.3vw,1.05rem) ui-monospace,SFMono-Regular,Menlo,monospace}.terminal-command span{color:#d6ee79}
+.terminal-statement{margin:0 0 25px 31px;color:#f1f2ec;font-size:clamp(1.03rem,1.9vw,1.55rem);line-height:1.48;font-weight:500;letter-spacing:-.035em}
+.terminal-rule{height:1px;background:#3b493e;margin:24px 0}.terminal-focus{display:flex;align-items:center;gap:16px;margin:19px 0 0 31px}.terminal-icon{display:grid;place-items:center;flex:0 0 44px;height:44px;border:1px solid #526543;border-radius:13px;color:#d6ee79;font:700 1.2rem ui-monospace,monospace;background:#283329}.terminal-focus strong,.terminal-focus small{display:block}.terminal-focus strong{font-size:clamp(.82rem,1.2vw,1rem);color:#edf0e8}.terminal-focus small{margin-top:5px;color:#9da99c;font:500 clamp(.68rem,.95vw,.8rem) ui-monospace,SFMono-Regular,Menlo,monospace}.terminal-bottom-rule{margin-top:25px}.terminal-footer{display:flex;justify-content:space-between;font-size:clamp(.58rem,.82vw,.72rem);line-height:1.35}.terminal-footer span:first-child{color:#cfe67c}.cyber-note{position:absolute;z-index:3;right:1%;bottom:5%;padding:17px 23px;display:flex;align-items:flex-start;gap:12px;transform:rotate(3deg);background:#d9ec83;color:#243021;box-shadow:0 8px 18px #17201920}.cyber-note span{font-size:1.45rem}.cyber-note strong{font-size:clamp(.8rem,1.2vw,1rem);line-height:1.45}.cyber-side-label{position:absolute;left:8px;bottom:9%;writing-mode:vertical-rl;transform:rotate(180deg);color:#84917e;font:600 .65rem ui-monospace,monospace;letter-spacing:.18em}
+@media(max-width:760px){.hero-portrait.cyber-visual{height:560px;min-height:560px}.cyber-terminal{right:5%;top:4%;bottom:8%;width:83%;padding:29px 24px}.cyber-workbench{top:52%;width:59%;padding-left:90px}.cyber-workbench>span{left:17px}.cyber-workbench>span:nth-child(2){left:37px}.cyber-workbench>span:nth-child(3){left:57px}.cyber-note{right:2%;bottom:3%;padding:12px 15px}.cyber-side-label{left:3px;font-size:.55rem}.terminal-statement{margin-left:20px}.terminal-focus{margin-left:20px;gap:11px}.terminal-icon{flex-basis:38px;height:38px}}
+@media(max-width:430px){.hero-portrait.cyber-visual{height:530px;min-height:530px}.cyber-terminal{right:3%;width:89%;padding:24px 18px}.terminal-statement{font-size:1rem}.terminal-focus small{font-size:.62rem}.cyber-workbench{width:67%;padding-left:83px}}
+/* Let the custom workspace illustration carry the hero visual */
+.hero-portrait.cyber-visual{margin:0;height:min(64vh,560px);min-height:390px;border-radius:28px;background:#f0f1e7;background-image:none;box-shadow:0 18px 42px #51433614}
+.hero-portrait.cyber-visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:inherit}
+@media(max-width:760px){.hero-portrait.cyber-visual{height:auto;min-height:0;aspect-ratio:760/650}}
+
+/* Clear surfaces and readable contrast across the single-page sections */
+#about{background:#fffdf9}
+#experience{background:#f3f1eb}
+#experience .timeline .card{background:#fffdf9;border:1px solid #e4dfd5;box-shadow:0 10px 26px #38382d0b}
+#experience .timeline .card h3{color:#292c28}
+#experience .timeline .card-sub,#experience .timeline .card-meta{color:#565d55}
+#experience .tag{background:#f0eee5;color:#394438}
+#skills .skill-card,#certifications .cert-card,#certifications .edu-card{border:1px solid #e4dfd5}
+#skills .skill-card h3,#certifications .cert-card h3,#certifications .edu-card h3{color:#292c28}
+#skills .skill-index,#skills .skill-mark,#certifications .card-sub,#certifications .cert-id{color:#515a50}
+#skills .tag,#certifications .tag,#certifications .tag-pill{border:1px solid #ddd9cd;color:#343a33;background:#f5f3eb}
+#certifications .cert-thumb-wrap{border:1px solid #ded9ce}
+#contact .contact-intro,#contact .contact-fit article,#contact .contact-details div{border:1px solid #e3ded4}
+#contact .contact-details span{color:#525a51}
+#contact .contact-fit h3,#contact .contact-intro h2{color:#292c28}
+
+#about .about-cards .feature-card:first-child{background:#e8ede2;border:1px solid #d4ddce;border-top:3px solid #83977a;box-shadow:0 8px 22px #39443110}
+#about .about-cards .feature-card:first-child h3{color:#263128}
+#about .about-cards .feature-card:first-child p{color:#465047}
+#about .about-cards .feature-card:first-child .feature-icon{color:#536d51}
