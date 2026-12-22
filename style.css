@@ -281,3 +281,15 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
 #about .about-cards .feature-card:first-child h3{color:#263128}
 #about .about-cards .feature-card:first-child p{color:#465047}
 #about .about-cards .feature-card:first-child .feature-icon{color:#536d51}
+
+.cyber-visual--image{position:relative;aspect-ratio:3/2;height:auto;min-height:0;overflow:hidden;border-radius:26px;background:#f8eee4;box-shadow:0 20px 44px #44352b22}
+.cyber-visual--image>img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;border-radius:inherit}
+.cyber-traffic-overlay{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.traffic-packet{fill:#ffe1bd;stroke:#fff7ed;stroke-width:4;filter:drop-shadow(0 0 12px #f5c999);opacity:.95}
+.traffic-packet--second{fill:#d9ecc8}.traffic-packet--third{fill:#ead5f5}
+.code-cursor{fill:#eac99f;filter:drop-shadow(0 0 5px #eac99f);animation:code-blink 1.05s steps(2,start) infinite}
+@keyframes code-blink{to{visibility:hidden}}
+@media(prefers-reduced-motion:reduce){.traffic-packet{display:none}.code-cursor{animation:none;opacity:.8}}
+
+.cyber-visual--image{width:86%;max-width:500px;justify-self:center}
+@media(max-width:760px){.cyber-visual--image{width:min(100%,460px)}}

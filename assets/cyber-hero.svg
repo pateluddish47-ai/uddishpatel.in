@@ -1,57 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 650" fill="none">
  <defs>
-  <linearGradient id="paper" x1="85" y1="40" x2="666" y2="618" gradientUnits="userSpaceOnUse"><stop stop-color="#F4F1E8"/><stop offset="1" stop-color="#EDEFE4"/></linearGradient>
-  <linearGradient id="screen" x1="204" y1="154" x2="586" y2="497" gradientUnits="userSpaceOnUse"><stop stop-color="#29352D"/><stop offset="1" stop-color="#19241E"/></linearGradient>
-  <linearGradient id="shield" x1="481" y1="212" x2="592" y2="422" gradientUnits="userSpaceOnUse"><stop stop-color="#DDE99F"/><stop offset="1" stop-color="#B9CC7A"/></linearGradient>
-  <filter id="shadow" x="116" y="100" width="570" height="466" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#33392F" flood-opacity=".16"/></filter>
+  <linearGradient id="paper" x1="85" y1="40" x2="666" y2="618" gradientUnits="userSpaceOnUse"><stop stop-color="#FCE4D0"/><stop offset="1" stop-color="#F5E8DA"/></linearGradient>
+  <linearGradient id="screen" x1="204" y1="154" x2="586" y2="497" gradientUnits="userSpaceOnUse"><stop stop-color="#302A27"/><stop offset="1" stop-color="#211F1D"/></linearGradient>
+  <linearGradient id="shield" x1="481" y1="212" x2="592" y2="422" gradientUnits="userSpaceOnUse"><stop stop-color="#F2C4A0"/><stop offset="1" stop-color="#D5C49C"/></linearGradient>
+  <filter id="shadow" x="116" y="100" width="570" height="466" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#51433C" flood-opacity=".16"/></filter>
  </defs>
  <style>@media (prefers-reduced-motion: reduce) {.traffic-packet,.editor-caret{display:none}}</style>
  <rect width="760" height="650" rx="34" fill="url(#paper)"/>
  <!-- quiet contour field -->
- <g stroke="#AAB89C" stroke-opacity=".28" stroke-width="1.4" fill="none">
+ <g stroke="#B8AA9D" stroke-opacity=".28" stroke-width="1.4" fill="none">
    <path d="M-40 139C94 188 110 30 269 38s157 131 327 65 150-31 206 2M-35 207c134 48 172-109 317-96s148 122 302 71 154-21 216 20M-44 474c146-49 136-191 311-184s171 156 326 107 137-80 205-57"/>
    <circle cx="376" cy="325" r="246" stroke-dasharray="5 8"/>
  </g>
- <circle cx="598" cy="116" r="80" fill="#DDE7B9" opacity=".7"/><circle cx="123" cy="520" r="46" fill="#E7C49A" opacity=".7"/>
- <path d="M77 123 149 81l69 42-69 42-72-42Z" fill="#DCE7B5" opacity=".85"/>
+ <circle cx="598" cy="116" r="80" fill="#EFD8C5" opacity=".7"/><circle cx="123" cy="520" r="46" fill="#E7C5A6" opacity=".7"/>
+ <path d="M77 123 149 81l69 42-69 42-72-42Z" fill="#EAD9C8" opacity=".85"/>
  <g filter="url(#shadow)">
    <!-- floating browser / workspace -->
    <rect x="140" y="116" width="500" height="366" rx="24" fill="#FFFEFA"/>
-   <path d="M164 116h452a24 24 0 0 1 24 24v47H140v-47a24 24 0 0 1 24-24Z" fill="#E9E7DD"/>
-   <circle cx="171" cy="153" r="7" fill="#C98C67"/><circle cx="196" cy="153" r="7" fill="#C6BD80"/><circle cx="221" cy="153" r="7" fill="#8FA78D"/>
+   <path d="M164 116h452a24 24 0 0 1 24 24v47H140v-47a24 24 0 0 1 24-24Z" fill="#EEE4DC"/>
+   <circle cx="171" cy="153" r="7" fill="#C98C67"/><circle cx="196" cy="153" r="7" fill="#B3A4B2"/><circle cx="221" cy="153" r="7" fill="#AA907D"/>
    <rect x="270" y="140" width="220" height="25" rx="12.5" fill="#F8F7F1"/>
-   <circle cx="289" cy="152.5" r="4" fill="#8FA78D"/><path d="M302 153h147" stroke="#D0D2C7" stroke-width="5" stroke-linecap="round"/>
+   <circle cx="289" cy="152.5" r="4" fill="#AA907D"/><path d="M302 153h147" stroke="#D0D2C7" stroke-width="5" stroke-linecap="round"/>
    <rect x="162" y="202" width="456" height="254" rx="14" fill="url(#screen)"/>
    <!-- editor content -->
-   <rect x="182" y="221" width="190" height="216" rx="10" fill="#202C25"/>
-   <circle cx="199" cy="242" r="4" fill="#D6E58D"/><path d="M211 242h90" stroke="#AAB5A6" stroke-width="5" stroke-linecap="round"/>
-   <path d="m198 274 8 7-8 7m19-1h56m-75 34 8 7-8 7m19-1h92m-111 33 8 7-8 7m19-1h68m-87 33 8 7-8 7m19-1h85" stroke="#C6D18A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-   <path d="M222 279h104m-104 67h120m-120 66h92" stroke="#819187" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+   <rect x="182" y="221" width="190" height="216" rx="10" fill="#282521"/>
+   <circle cx="199" cy="242" r="4" fill="#E8B982"/><path d="M211 242h90" stroke="#C6B7AB" stroke-width="5" stroke-linecap="round"/>
+   <path d="m198 274 8 7-8 7m19-1h56m-75 34 8 7-8 7m19-1h92m-111 33 8 7-8 7m19-1h68m-87 33 8 7-8 7m19-1h85" stroke="#E5B78E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+   <path d="M222 279h104m-104 67h120m-120 66h92" stroke="#998B83" stroke-width="4" stroke-linecap="round" opacity=".75"/>
    <!-- split code editor and live network view -->
-   <rect x="389" y="221" width="209" height="216" rx="10" fill="#F3F1E8"/>
+   <rect x="389" y="221" width="209" height="216" rx="10" fill="#F8F2EB"/>
    <text x="410" y="251" fill="#30392F" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.3">NETWORK TRAFFIC</text>
    <rect x="410" y="265" width="167" height="1" fill="#D6D8CD"/>
-   <g stroke="#AAB99B" stroke-width="2" opacity=".85">
+   <g stroke="#BAAA9D" stroke-width="2" opacity=".85">
      <path d="M430 301 488 318 556 295M430 301 447 369 488 318M488 318 532 379 556 295M447 369 532 379"/>
    </g>
-   <g fill="#F3F1E8" stroke="#71886D" stroke-width="3">
-     <circle cx="430" cy="301" r="9"/><circle cx="488" cy="318" r="11" fill="#DDE7B9"/><circle cx="556" cy="295" r="9"/><circle cx="447" cy="369" r="9"/><circle cx="532" cy="379" r="10"/>
+   <g fill="#F8F2EB" stroke="#9E806D" stroke-width="3">
+     <circle cx="430" cy="301" r="9"/><circle cx="488" cy="318" r="11" fill="#EFD8C5"/><circle cx="556" cy="295" r="9"/><circle cx="447" cy="369" r="9"/><circle cx="532" cy="379" r="10"/>
    </g>
    <g class="traffic-packet" fill="#C88C67">
      <circle r="4"><animateMotion dur="2.4s" repeatCount="indefinite" path="M430 301 488 318 556 295"/></circle>
      <circle r="3.5"><animateMotion dur="2.9s" begin="-.8s" repeatCount="indefinite" path="M447 369 488 318 556 295"/></circle>
      <circle r="3.5"><animateMotion dur="3.2s" begin="-1.5s" repeatCount="indefinite" path="M430 301 447 369 532 379"/></circle>
    </g>
-   <circle cx="410" cy="414" r="5" fill="#91A785"/><text x="422" y="418" fill="#596357" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing=".8">3 NODES ACTIVE</text>
+   <circle cx="410" cy="414" r="5" fill="#A88B78"/><text x="422" y="418" fill="#596357" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing=".8">3 NODES ACTIVE</text>
    <!-- blinking editor caret -->
-   <rect class="editor-caret" x="333" y="410" width="4" height="11" rx="1" fill="#D6E58D"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
+   <rect class="editor-caret" x="333" y="410" width="4" height="11" rx="1" fill="#E8B982"><animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></rect>
    <!-- laptop base -->
-   <path d="M118 483h544l46 34a10 10 0 0 1-6 18H91a10 10 0 0 1-6-18l33-34Z" fill="#D1D3C8"/>
-   <path d="M315 491h151l20 22H296l19-22Z" fill="#B5B9AC"/>
+   <path d="M118 483h544l46 34a10 10 0 0 1-6 18H91a10 10 0 0 1-6-18l33-34Z" fill="#D5CEC6"/>
+   <path d="M315 491h151l20 22H296l19-22Z" fill="#BEB5AD"/>
  </g>
  <!-- restrained floating skill labels -->
- <g transform="rotate(-5 627 262)"><rect x="563" y="237" width="128" height="43" rx="21.5" fill="#FCFBF6" stroke="#D8DDC5"/><circle cx="584" cy="258" r="5" fill="#91A785"/><text x="598" y="263" fill="#485247" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing=".6">WEB SECURITY</text></g>
- <g transform="rotate(4 134 414)"><rect x="66" y="393" width="119" height="42" rx="21" fill="#F0D7BC"/><text x="91" y="419" fill="#54463A" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1">FLASK / PY</text></g>
- <path d="M613 527h76m-38-38v76" stroke="#8DA183" stroke-width="3" stroke-linecap="round" opacity=".65"/>
- <circle cx="95" cy="103" r="5" fill="#9BAB83"/><circle cx="687" cy="534" r="5" fill="#C48A68"/>
+ <g transform="rotate(-5 627 262)"><rect x="563" y="237" width="128" height="43" rx="21.5" fill="#FCFBF6" stroke="#E4D8CC"/><circle cx="584" cy="258" r="5" fill="#A88B78"/><text x="598" y="263" fill="#4D413A" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing=".6">WEB SECURITY</text></g>
+ <g transform="rotate(4 134 414)"><rect x="66" y="393" width="119" height="42" rx="21" fill="#F0D7BC"/><text x="91" y="419" fill="#54463F" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="1">FLASK / PY</text></g>
+ <path d="M613 527h76m-38-38v76" stroke="#AA907D" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+ <circle cx="95" cy="103" r="5" fill="#AA907D"/><circle cx="687" cy="534" r="5" fill="#C48A68"/>
 </svg>
